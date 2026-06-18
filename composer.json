@@ -1,0 +1,21 @@
+{
+    "name": "wissal/url-shortener",
+    "description": "Application web PHP de raccourcissement de lien",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Wissal\\UrlShortener\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "EL ZIANI Wissal"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "couchbase/couchbase": "4.2",
+        "endroid/qr-code": "^6.0"
+    }
+}
